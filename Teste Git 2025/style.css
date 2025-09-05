@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.quadrados{
+    width: 100vw;
+    height: 200px;
+    background-color: rgb(0, 252, 25);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.quadrados div{
+    width: 10%;
+    height: 80px;
+    background-color: rgb(0, 124, 249);
+    border-width: 50px;
+    
+}
+.circulos{
+    width: 100vw;
+    height: 200px;
+    background-color: rgb(88, 1, 1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.circulos div{
+    width: 10%;
+    height: 80px;
+    background-color: rgb(235, 151, 49);
+    border-radius: 50%;
+}
